@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <title>Accueil</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="/assets/js/contact.js" defer></script>
+</head>
+
+<body>
+
+  <header class="header">
+    <a href="index.html"><img class="logo" src="/assets/img/logo.jpg" alt="Logo"/></a>
+    <nav class="nav-menu">
+      <ul>
+        <li><a href="services.html">Nos services</a></li>
+        <li><a href="contact.html">Nous contacter</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+ <main class="page-contact">
+      <section class="contact-section">
+        <h1>Nous contacter</h1>
+
+        <div class="contact-content">
+          <div class="contact-info">
+            <p>475 Rue du Cégep, Sherbrooke, QC</p>
+            <p>+1 819-564-6350</p>
+            <p>support@besttv.ca</p>
+          </div>
+
+        <form id="contactForm" class="contact-form">
+          <label for="name">Nom :</label>
+          <input type="text" id="name" name="name">
+          <span class="error-message" id="error-name"></span>
+
+          <label for="email">Courriel :</label>
+          <input type="email" id="email" name="email">
+          <span class="error-message" id="error-email"></span>
+
+          <label for="message">Message :</label>
+          <textarea id="message" name="message" rows="5"></textarea>
+          <span class="error-message" id="error-message"></span>
+
+          <button type="submit">Envoyer</button>
+        </form>
+        </div>
+      </section>
+  </main>
+
+  <footer class="footer">
+      <p id="bottom">
+      Cegep de Sherbrooke 2025 - All Rights Reserved
+      </p>
+  </footer>
+
+</body>
+
+</html>

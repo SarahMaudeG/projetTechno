@@ -1,0 +1,422 @@
+:root {
+  --main-bg: rgba(223, 235, 241, 0.696);
+  --button-bg: rgba(196, 206, 210, 0.696);
+  --button-border:rgba(184, 200, 206, 0.696);
+  --bleu: #22b5c8;
+  --font: Segoe UI;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 30px;
+  background-color: var(--main-bg);
+  border-bottom: 2px solid rgba(128, 128, 128, 0.589);
+}
+
+.titre {
+  font-family: var(--font), sans-serif;
+  font-size: 32px;
+  margin-left: 15px;
+  color: var(--bleu);
+}
+
+.nav-menu ul {
+  list-style: none;
+  display: flex;
+  gap: 30px; /* espace entre les liens */
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  font-size: 18px;
+  color: #333;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.nav-menu a:hover {
+  color: var(--bleu);
+}
+
+header {
+  grid-area: header;
+  border-bottom: 2px solid rgba(128, 128, 128, 0.589);
+}
+  
+nav {
+  grid-area: nav;
+}
+
+.grid{
+  display:grid;
+  grid-template-areas: 
+  "header"
+  "main"
+  "footer";
+  margin: 0px;
+}
+
+.logo
+{
+  width:150px;
+  height:auto;
+}
+
+.panel {
+  width: 0;
+  position: fixed;
+  height: 300px;
+  top: 0;
+  left: 0;
+  background-color: rgb(66, 66, 66);
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+  z-index: 2;
+}
+
+.panel a {
+  padding: 10px 20px;
+  text-decoration: none;
+  font-size: 18px;
+  color: rgb(121, 219, 203);
+  display: block;
+  transition: 0.3s;
+}
+
+.panel a:hover {
+  color: #f1f1f1;
+}
+
+.panel .closebtn {
+  position: absolute;
+  top: 20px;
+  right: 45px;
+  font-size: 36px;
+  color: white;
+  background-color: rgb(66, 66, 66);
+  border-radius: 5px 5px 5px 5px;
+}
+
+.openbtn {
+  font-size: 25px;
+  background-color: #111;
+  color: white;
+  padding: 5px 5px;
+  border: none;
+  border-radius: 0px 5px 5px 0px;
+  cursor: pointer;
+  left:0;
+  top:60px;
+  position:absolute;
+}
+
+.nav-menu
+{
+  display:block;
+}
+
+main {
+  grid-area: main;
+  min-height: 500px;
+} 
+
+/*--------- CSS FOOTER --------*/
+
+.footer 
+{
+  width:100%;
+  height:100px;
+  justify-content: center;
+  display: flex;
+  background-size: cover;
+  margin-top: 30px;
+  bottom: 0;
+}
+
+footer {
+  grid-area: footer;
+}
+
+/*--------- ------------ --------*/
+/*--------- CSS ACCUEIL --------*/
+
+.img
+{
+  align-items:center;
+  justify-content: center;
+  position:relative;
+  text-align: center;
+  margin: 70px auto;
+  display:flex;
+  width: 60%;
+  height:40%;
+  border-radius: 5px;
+}
+
+
+/*------------------------À PROPOS------------------------*/
+.page-apropos {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+.page-apropos .about-section {
+  padding: 40px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.page-apropos .about-section h1 {
+  text-align: center;
+}
+
+.page-apropos .about-image {
+  width: 80%;
+  margin-left: 10%;
+  border-radius: 8px;
+}
+
+.page-apropos .features {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 30px;
+}
+
+.page-apropos .feature-item {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.page-apropos .about-p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-top: 20px;
+}
+/*------------------------------------------------------------*/
+/*------------------------NOS SERVICES------------------------*/
+.page-nos-services {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+.page-nos-services .grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+.page-nos-services .grid-item {
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 250px;
+  opacity: 0.6; 
+  transition: opacity 1s ease;
+}
+
+.page-nos-services .grid-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.page-nos-services .grid-text {
+  padding: 20px;
+  font-size: 1rem;
+  text-align: center;
+  color: #333;
+}
+
+.page-nos-services .grid-container:hover .grid-item {
+  opacity: 0.6;
+}
+
+.page-nos-services .grid-container .grid-item:hover {
+  opacity: 1;
+}
+/*------------------------------------------------------------*/
+
+/*------------------------RESPONSIVE------------------------*/
+
+/* Tablettes */
+@media (max-width: 850px) {
+  /*--------------À Propos-----------------*/
+  .page-apropos .about-section {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap; 
+      padding: 20px;
+  }
+  
+  .page-apropos .about-image {
+      width: 40%;
+      border-radius: 8px;
+      margin: 0;
+  }
+  
+  .page-apropos .about-p {
+      width: 55%;
+      margin: 0; 
+  }
+  
+  .page-apropos .about-section > h1 {
+      width: 100%;
+      text-align: center;
+      margin-bottom: 20px;
+  }
+
+  .page-apropos .features {
+      gap: 15px;
+  }
+
+  .page-apropos .feature-item {
+    flex: 1 1 30%;
+    width: 100%;
+  }
+
+  /*----------------Nos Services--------------*/
+  .page-nos-services .grid-container {
+      grid-template-columns: repeat(2, 1fr); 
+      max-width: 90%;
+      margin: 30px auto;
+      padding: 15px;
+  }
+
+  .page-nos-services .grid-item {
+      height: 200px; 
+  }
+
+  .page-nos-services .grid-text {
+      font-size: 0.9rem; 
+      padding: 15px;
+  }
+
+  .page-nos-services .grid-item:last-child {
+      grid-column: 1 / -1;
+  }
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+  /*--------------À Propos-----------------*/
+  .page-apropos .about-section {
+      display: flex;
+      flex-direction: column;
+      padding: 15px;
+      max-width: 95%;
+  }
+
+  .page-apropos .about-image {
+      width: 80%; 
+      margin-left: auto;
+      margin-right: auto;
+      border-radius: 8px;
+  }
+
+  .page-apropos .about-p {
+      width: 100%; 
+      margin: 0px;
+  }
+
+  .page-apropos .about-text {
+      width: 100%;
+      margin-top: 15px;
+  }
+
+  .page-apropos .features {
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      margin-top: 20px;
+  }
+
+  /*----------------Nos Services--------------*/
+  .page-nos-services .grid-container {
+      grid-template-columns: 1fr; 
+      max-width: 95%;
+      margin: 20px auto;
+      padding: 10px;
+  }
+
+  .page-nos-services .grid-item {
+      height: 180px; 
+      grid-column: auto; 
+  }
+
+  .page-nos-services .grid-text {
+      font-size: 0.85rem; 
+      padding: 10px;
+  }
+}
+/*------------------------------------------------------------*/
+
+/* -------------------- FORMULAIRE CONTACT -------------------- */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px; 
+  max-width: 500px;
+  margin: 20px auto; 
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.contact-form label {
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: black;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  width: 95%;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+}
+
+.contact-form button {
+  background-color: var(--bleu);
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.error-message {
+  color: red;
+  font-size: 13px;
+  margin-top: 0px;
+  display: block;
+}
+
